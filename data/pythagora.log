@@ -1,0 +1,209 @@
+2025-10-06T09:54:25.151Z INFO SharedStateManager initialized
+2025-10-06T09:54:25.152Z INFO [Migration] Checking for database migration...
+2025-10-06T09:54:25.646Z INFO [Migration] No migration needed
+2025-10-06T09:54:25.649Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-06T09:54:25.663Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4] Project root:
+2025-10-06T09:54:25.665Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma] Schema path:
+2025-10-06T09:54:25.667Z INFO [file:/pythagora/pythagora-core/data/database/pythagora.db] Database URL:
+2025-10-06T09:54:25.671Z INFO [true] Schema exists:
+2025-10-06T09:54:25.674Z INFO Running prisma generate first...
+2025-10-06T09:54:32.057Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.2) to .\src\generated\prisma in 333ms
+
+] Prisma generate result:
+2025-10-06T09:54:32.058Z INFO Running prisma db push to sync schema...
+2025-10-06T09:54:36.251Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:/pythagora/pythagora-core/data/database/pythagora.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.2) to .\src\generated\prisma in 668ms
+
+] Prisma db push result:
+2025-10-06T09:54:36.256Z INFO Is remote: false
+2025-10-06T09:54:36.263Z INFO Starting Local. Installation path: undefined
+2025-10-06T09:56:20.604Z INFO [[object Object]] MainProvider handleMessage
+2025-10-06T09:56:23.555Z INFO [[object Object]] MainProvider handleMessage
+2025-10-06T09:56:23.556Z INFO [[object Object]] Center panel message:
+2025-10-06T09:56:23.556Z INFO [[object Object]] MainProvider handleMessage
+2025-10-06T09:56:23.557Z INFO [[object Object]] Center panel message:
+2025-10-06T09:56:23.557Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-06T09:56:23.558Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-06T09:56:23.558Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-06T09:56:23.560Z INFO MainProvider: Center panel disposed
+2025-10-08T05:24:43.876Z INFO Closing entire Pythagora extension...
+2025-10-08T05:24:43.911Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+	at new CR (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:115607)
+	at j4.U (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120217)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117711)
+	at Kb.g (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41045)
+	at Kb.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:40549)
+	at Object.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:103656)
+	at closeEntirePythagoraExtension (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:302:31)
+	at Object.deactivate (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:212:15)
+	at aJ.eb (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11836)
+	at file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9986
+	at Array.map (<anonymous>)
+	at aJ.$ (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9974)
+	at aJ.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:10217)
+	at RP.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:914)
+	at bs (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:10410)
+	at MessagePortMain.<anonymous> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:6949)
+	at MessagePortMain.emit (node:events:518:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+	at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-10-08T11:00:45.477Z INFO SharedStateManager initialized
+2025-10-08T11:00:45.479Z INFO [Migration] Checking for database migration...
+2025-10-08T11:00:45.873Z INFO [Migration] No migration needed
+2025-10-08T11:00:45.874Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-08T11:00:45.883Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4] Project root:
+2025-10-08T11:00:45.884Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\prisma\schema.prisma] Schema path:
+2025-10-08T11:00:45.885Z INFO [file:/pythagora/pythagora-core/data/database/pythagora.db] Database URL:
+2025-10-08T11:00:45.886Z INFO [true] Schema exists:
+2025-10-08T11:00:45.887Z INFO Running prisma generate first...
+2025-10-08T11:00:52.975Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.2) to .\src\generated\prisma in 557ms
+
+] Prisma generate result:
+2025-10-08T11:00:52.976Z INFO Running prisma db push to sync schema...
+2025-10-08T11:01:01.093Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:/pythagora/pythagora-core/data/database/pythagora.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.2) to .\src\generated\prisma in 535ms
+
+] Prisma db push result:
+2025-10-08T11:01:01.113Z INFO Is remote: false
+2025-10-08T11:01:01.126Z INFO Starting Local. Installation path: undefined
+2025-10-08T15:51:59.771Z INFO [[object Object]] MainProvider handleMessage
+2025-10-08T15:52:03.245Z INFO [[object Object]] MainProvider handleMessage
+2025-10-08T15:52:03.246Z INFO [[object Object]] Center panel message:
+2025-10-08T15:52:03.248Z INFO [[object Object]] MainProvider handleMessage
+2025-10-08T15:52:03.249Z INFO [[object Object]] Center panel message:
+2025-10-08T15:52:03.251Z INFO [MainProvider] Center panel ready - processing ready handler
+2025-10-08T15:52:03.252Z INFO [MainProvider] Center panel ready - flushing 0 buffered messages
+2025-10-08T15:52:03.253Z INFO [Message Router] Routing getProjectInfo through unified router
+2025-10-08T17:55:00.789Z INFO Closing entire Pythagora extension...
+2025-10-08T17:55:00.809Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new CR (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:115607)
+    at j4.U (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120217)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117711)
+    at Kb.g (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41045)
+    at Kb.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:40549)
+    at Object.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:103656)
+    at closeEntirePythagoraExtension (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:302:31)
+    at Object.deactivate (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.4\out\extension.js:212:15)
+    at aJ.eb (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11836)
+    at file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9986
+    at Array.map (<anonymous>)
+    at aJ.$ (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9974)
+    at aJ.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:10217)
+    at RP.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:914)
+    at bs (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:10410)
+    at MessagePortMain.<anonymous> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:6949)
+    at MessagePortMain.emit (node:events:518:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+2025-10-10T01:04:11.395Z INFO SharedStateManager initialized
+2025-10-10T01:04:11.397Z INFO Is remote: false
+2025-10-10T01:04:11.399Z INFO Starting Local. Installation path: undefined
+2025-10-10T01:04:11.401Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-10T01:04:11.405Z INFO Installation path exists: c:\Users\krish\Downloads\herbflow-chain-main\herbflow-chain-main
+2025-10-10T01:04:11.406Z INFO Initializing database with URL: file:C:\Users\krish\AppData\Local\Temp\pythagora-temp\pythagora.db
+2025-10-10T01:04:11.415Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13] Project root:
+2025-10-10T01:04:11.416Z INFO [c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\prisma\schema.prisma] Schema path:
+2025-10-10T01:04:11.417Z INFO [file:C:\Users\krish\AppData\Local\Temp\pythagora-temp\pythagora.db] Database URL:
+2025-10-10T01:04:11.419Z INFO [true] Schema exists:
+2025-10-10T01:04:11.420Z INFO Running prisma generate first...
+2025-10-10T01:06:08.624Z INFO [Prisma schema loaded from prisma\schema.prisma
+
+✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 909ms
+
+] Prisma generate result:
+2025-10-10T01:06:08.626Z INFO Running prisma db push to sync schema...
+2025-10-10T01:06:19.055Z INFO [Prisma schema loaded from prisma\schema.prisma
+Datasource "db": SQLite database "pythagora.db" at "file:C:\Users\krish\AppData\Local\Temp\pythagora-temp\pythagora.db"
+
+SQLite database pythagora.db created at file:C:\Users\krish\AppData\Local\Temp\pythagora-temp\pythagora.db
+
+Your database is now in sync with your Prisma schema. Done in 269ms
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (6.16.3) to .\src\generated\prisma in 831ms
+
+] Prisma db push result:
+2025-10-10T01:06:19.056Z INFO Database initialized successfully
+2025-10-10T01:06:19.056Z INFO [Migration] Checking for database migration...
+2025-10-10T01:06:23.412Z INFO [Migration] No migration needed
+2025-10-10T01:25:48.437Z INFO Closing entire Pythagora extension...
+2025-10-10T01:25:48.449Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new CR (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:115607)
+    at j4.U (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120217)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:117711)
+    at Kb.g (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:41045)
+    at Kb.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:112:40549)
+    at Object.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:199:103656)
+    at closeEntirePythagoraExtension (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:380:31)
+    at Object.deactivate (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.13\out\extension.js:290:15)
+    at aJ.eb (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:11836)
+    at file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9986
+    at Array.map (<anonymous>)
+    at aJ.$ (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:9974)
+    at aJ.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:10217)
+    at RP.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:914)
+    at bs (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:10410)
+    at MessagePortMain.<anonymous> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:391:6949)
+    at MessagePortMain.emit (node:events:518:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}
+2025-10-30T05:35:59.369Z INFO SharedStateManager initialized
+2025-10-30T05:35:59.370Z INFO Is remote: false
+2025-10-30T05:35:59.371Z INFO Starting Local. Installation path: undefined
+2025-10-30T05:35:59.372Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-30T05:35:59.373Z INFO Installation path exists: c:\Users\krish\Downloads\herbflow-chain-main\herbflow-chain-frontend
+2025-10-30T05:35:59.374Z INFO Initializing database with URL: file:C:\Users\krish\AppData\Local\Temp\pythagora-temp\pythagora.db
+2025-10-30T05:35:59.378Z INFO Database file exists, skipping prisma generate/push for faster startup
+2025-10-30T05:35:59.379Z INFO Database initialized successfully
+2025-10-30T05:35:59.379Z INFO [Migration] Checking for database migration...
+2025-10-30T05:35:59.516Z INFO [Migration] No migration needed
+2025-10-30T05:36:30.456Z INFO Closing entire Pythagora extension...
+2025-10-30T05:36:30.460Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new MR (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:116391)
+    at U4.U (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121001)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118495)
+    at iy.g (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:41101)
+    at iy.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:40605)
+    at Object.executeCommand (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:201:105071)
+    at closeEntirePythagoraExtension (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.24\out\extension.js:390:31)
+    at Object.deactivate (c:\Users\krish\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.24\out\extension.js:295:15)
+    at SZ.eb (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11797)
+    at file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///c:/Users/krish/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}

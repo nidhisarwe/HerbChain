@@ -1,0 +1,6 @@
+Blockchain/artifacts/   
+Blockchain/cache/   
+Blockchain/node_modules/    
+.DS_Store
+.env
+Blockchain/contracts/
